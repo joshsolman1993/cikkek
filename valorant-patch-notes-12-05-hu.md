@@ -1,7 +1,5 @@
 # VALORANT Patch Notes 12.05
 
-![](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/49f202be98d656f93b7e039a3a614615b60149ae-1920x1080.jpg?accountingTag=VAL&auto=format&fit=fill&q=80&w=1920)
-
 ![](https://cmsassets.rgpub.io/sanity/images/dsfx7636/news_live/49f202be98d656f93b7e039a3a614615b60149ae-1920x1080.jpg?accountingTag=VAL&auto=format&fit=fill&q=80&w=1184)
 
 # VALORANT Patch Notes 12.05
